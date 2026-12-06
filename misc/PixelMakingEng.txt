@@ -1,0 +1,1739 @@
+ [TL note: Things in square brackets are added by the translator.]
+
+
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+
+
+https://web.archive.org/web/20010711061227fw_/http://hp.vector.co.jp/authors/VA022293/WorkL.html
+
+(PixAni.gif) [Missing Image]
+
+This is mostly a private [game] development diary.
+There will be idiosyncratic language, so apologies
+
+Regarding the Studio's past⊿
+Trying to draw map chips⊿ [tilesets]
+Gamedev monologuing (5/10)⊿
+Gamedev monologuing 2 (7/1)⊿
+Public development screenshots! (5/5)⊿
+
+(New.gif) Emergency Azarashi remaking! (7/8)⊿ [Missing image]
+
+From Naoku (5/11)⊿
+
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+
+https://web.archive.org/web/20010721214434fw_/http://hp.vector.co.jp/authors/VA022293/Making/Memories.html
+
+< Regarding The Studio's Past >
+
+
+Pixel-Online was originally a site called Studio Pixel.
+Well, the activities being carried out weren't particularly different from now, though.
+At the time, while I was going to school, I would occasionally become obsessed with game development.
+
+Because for Pixel, games are something to be made.
+If one were to ask why - well, it's a kind of self-satisfaction, that's all there is to say.
+And so, no matter how much time passes, my creations will be nonchalantly produced sketches,
+rather than finely detailed and completed products.
+
+Still, beginning a new work is always a fresh feeling.
+No matter how may times I am defeated, I will always get up and start creating something again.
+Dreaming of the day I complete it...☆
+
+-------------------------2000/8/9
+
+
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+
+
+https://web.archive.org/web/20010721175330fw_/http://hp.vector.co.jp/authors/VA022293/Making/Work01.html
+
+< Map Chip > [i.e. tilesets]
+
+(Parts.gif) [Missing image]
+
+Whether [the] game is completed or not,
+almost entirely depends on how tense Pixel is feeling.
+Anyways, I'll try my hand at drawing some tilesets that
+don't [necessarily] have any purpose.
+-------------------------2000/7/20
+
+Man, I wonder what it is exactly.
+The appeal that these 16x16 tiles have...
+I sure am an NES-era old man, aren't I.
+-------------------------2000/8/11
+
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+
+
+https://web.archive.org/web/20010721214252fw_/http://hp.vector.co.jp/authors/VA022293/Making/Aza2.html
+
+< Emergency Azarashi Remaking! >
+
+Some magazine somewhere says,
+"Kindly let us publish 'Azarashi' on a CD-ROM."
+How many times has it been...
+It makes me happy, but I already gave the distribution rights
+for the minigame "Azarashi" to Digital Famitsu [Magazine], so [now] I can't say yes.
+
+Although, as of late, I've been thinking I want to be able to give an answer when I'm asked about this sort of thing.
+It was in the middle of the night on the 2nd of July that I thought, "Actually, let's just remake it". 
+
+[So,] All of a sudden I decided to remake Azarashi.
+
+
+(Azarashi.gif) [Missing image]
+↑Last time (so I say, but it's been more than 4 years already),
+it was all pure pixel art, but this time I'll be putting my tablet to good use.
+Will I be able to surpass my previous work?!
+
+
+◆Aza01.lzh (82Kbyte)
+I was glued to my computer screen for almost 3 hours [straight] in the dead of night...
+Made headway on the graphics, music, and code all at the same time.
+Doing better than at my day job...
+For now, I got to the point where I have 3 [little animals] blinking in time to the provisional BGM. 
+↑You can download it [here]. It's not playable yet though...
+---------------------------------------------------------2001/07/02
+Mwahaha...
+I found a good place to stop at 3 a.m., and I should have gone to bed-
+But I couldn't fall asleep!! Hahaha!.
+It is now 5 o' clock, two hours later.
+I returned to my PC again and am writing this devlog.
+While I'm at it I'm progressing with development on Azarashi.
+I'm such an idiot!
+Will work be ok?!
+If I die, I'm sorry...
+---------------------------------------------------------2001/07/03
+◆Aza02.lzh (130Kbyte)
+Made sound effects, implemented falling, firing darts, and displaying one round's score. 
+The music is something I want to redo. The background also lacks substance.
+Also things like the title screen and stuff must be drawn on one image.
+Looks like I'll be taking the time to draw a schedule and plan stuff out.
+Even so, I should be able to make it in time before Monday. [i.e. 2001/07/09]
+I'll save the blood effects for last.
+---------------------------------------------------------2001/07/04
+◆Aza03.lzh (132Kbyte)
+Crazy hot out isn't it.
+Early morning, grappling with the heat, I kept stirring and falling back asleep,
+and ended up late for work. Got scolded by my manager...
+[Coming to] "Azarashi",
+I've implemented three rounds, a score list, and fade effect.
+With this, once data saving is in place, the game's system is all but revived.
+I was feeling drowsy all day today too, so I decided to go to bed early at 2 a.m.
+↑I bet you were expecting me to say "My computer stopped working!" as the reveal.
+Of course it's still working fine, silly☆
+---------------------------------------------------------2001/07/05
+Today, for producing Azarashi's BGM, I'm making some small changes to Organya's system.
+The BGM I was working on bit by bit at the office had a nice vibe to it,
+so based on that I'm working on this.
+Drew the game's main background. I did it cleanly and thoroughly, and it looks pretty nice.
+Also, dealing with the "Space key fade reset" that Maccoi mentioned. [TL note: Maccoi is a friend of Pixel's who has made some (lost to time) org music. Not sure what the space key fade reset thing is.]
+The game itself hasn't changed much so I'll pass on uploading it.
+I'm planning to put up the next version as the final debug build.
+To-do items...
+
+① BGM
+② Saving best score data
+③ Packing in the resource files
+④ Blood...
+⑤ Title screen (When I think about it there's a bunch of stuff...)
+
+If there's time left over, 余裕を見せたいと思う。[???]
+At any rate, I expect it to be finished by the beginning of next week.
+Please look forward to it, folks☆
+---------------------------------------------------------2001/07/06
+I touched up some parts of the background that were bothering me,
+and made the BGM. The BGM previously in use was a reject from an in-progress game.
+I was in high spirits while making it, but turns out the tune didn't quite fit the purpose.
+Ahh, there's nobody on ICQ right now... Wait, it's 4:30 already?!
+Blood spray [effect] done. Also reduced the game's speed slightly.
+I'm thinking of setting it up so the objective is 1400 points.
+Good luck.
+I received various ideas on my BBS,
+but it doesn't look like I'll be able to fulfill all of your expectations.
+Although, I am adding a small present system of sorts.
+It's nothing big, but this is one difference from the previous version.
+---
+Oops, it's morning already. The weather's good.
+Pretty much done. What's left is the title and accessorising...
+Mustering what little energy I have left to update the page.
+↓I'll be glad if you can make it to 1400 points.
+◆Aza04.lzh (146Kbyte)
+---------------------------------------------------------2001/07/07
+Finally finished☆
+There's some excitement over at the BBS, and I'm kind of happy.
+The final tasks took surprisingly long...
+The title screen, the "Studio Pixel" logo and stuff, I also made an icon.
+I basically just recoloured the previous one, but still.
+To be able to put in sound effects for the final score tally,
+I sorted the 256-colour palette, and jettisoned any unnecessary image and music data.
+To avoid tampering, I packaged the image and music data into the executable.
+In the end it came in at just about 130 Kb. (Didn't change that much, did it...)
+Just a little titbit now,
+but if you create a file called "LOVE" in the same folder as the executable...
+
+I'm grateful to everyone who cheered me on.
+I hope you will continue to support me.
+
+
+P.S....
+I was checking the BBS while it was uploading,
+and some things that needed fixing popped up.
+Like the "Alt+F4" thing or the "Restart function", 
+so because of stuff like that I interrupted the upload.
+Then came the problem of resolving these. The upload finished too, but not before 5 o'clock.
+Gotta sleep, gotta sleep.
+---------------------------------------------------------2001/07/08
+
+
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+
+
+https://web.archive.org/web/20010721215121fw_/http://hp.vector.co.jp/authors/VA022293/Making/OpenPict.html
+
+< Public Development Screenshots! >
+
+　The "adventure" that Pixel wants to depict,
+　it is with the intention that it be kept a "world of mystery" until the very end.
+　Those who purely want to enjoy the game,
+　should turn back now.
+　Only if you have an interest in what Pixel is actually doing,
+　[the process] itself, should you continue reading.
+
+(CurlyBoy.gif) [Missing image]
+↑While the protagonist is 16x16,
+if I drew it bigger it would be like this (?)
+
+-------------------------------------------------------------------
+
+(Fire.gif) [Missing image]
+↑This time, the main enemy characters are these guys called "Soa".
+They have a "Soap" motif, and they walk around or burn.
+Ah but with the way they look, these are just [nondescript] balls of fire that could be in any game.
+
+
+(Camp1.gif) [Missing image]
+↑Set up in opposition to the "Soas", we have the "Mimigas"
+They are friendly to the player. They mainly spend their time growing flowers.
+The motif was "rabbits with drooping ears".
+The white guy in the centre [here] is an example.
+
+
+(Angle.gif) [Missing image]
+↑While there are several varieties of "Soa", they are essentially small fry.
+Something like Shockers, so to speak. [TL note: Shockers are small-fry mooks from the Kamen Rider series.]
+---------------------------------------------------------2001/02/03
+
+(BlueSant.gif) [Missing image]
+↑There's about 100 kinds of monsters.
+No matter how strong the weapons you get your hands on,
+you'll be facing formidable foes everywhere.
+Fight like crazy! Your life depends on it!
+...I'm sorry, this sort of [game] screen is impossible. It was all a joke.
+---------------------------------------------------------2001/02/17
+
+(Item.gif) [Missing image]
+↑This time we have an upgraded item screen.
+How much do I want to enhance it? Well, as much as in The Final Fantasy Legend.
+Last time I cleared the game without using the item screen... [Does he mean his beta build, or the aforementioned FF Legend?]
+---------------------------------------------------------2001/02/25
+
+(Boss.gif) [Missing image]
+↑Boss appearance. "Soa Gravity" (Provisional name)
+I actually wanted to make it more flashy, but then beating it would be harder...
+It's just a tad more flashy than "Ikachan".
+"Mega Man" or "Milon's Secret Castle"... that sort of a vibe.
+Ah, both of those are NES...
+I did add a health bar, but I feel like there's not much time to be looking at it.
+
+Oh but now that I've shown you the boss, I don't have any more material left to show... sob sob
+---------------------------------------------------------2001/03/08
+
+(Face.gif) [Missing image]
+↑Face portrait display during conversation.
+Without the portraits, it gets confusing as to who is saying what.
+By the way, the one talking here is Chie (provisional name).
+---------------------------------------------------------2001/03/08
+
+(Climb.png) [Missing image]
+↑Increase in movement range after finding a weapon.
+In this aspect it's the same as "Ikachan".
+Influenced by "Tori Game" by Warano, I made the destruction effects a bit flashy...
+---------------------------------------------------------2001/07/16
+
+(Sand.png) [Missing image]
+↑Just in case, there are also stages coloured like this. (Just a few)
+Because somehow I've only been showing blueish ones so far.
+Details on the main [page].
+---------------------------------------------------------2001/07/16
+
+
+
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+
+
+https://web.archive.org/web/20010721215513fw_/http://hp.vector.co.jp/authors/VA022293/Making/Report.html
+
+
+< Game Development Monologuing > [TL note: I will use the word "gamedev" to refer also to the act of game development, rather than just 'game developer'.]
+
+(Yame.gif) [Missing image]
+↑ This in particular is a joke.
+I'm not abandoning my work for a hobby...
+At least, not yet...
+
+
+◆Pix0001.lzh (19Kbyte)
+A feeling of "Alright, now..."
+---------------------------------------------------------2000/8/23
+◆Pix0002.lzh (21Kbyte)
+Ah, it's been a week already?
+But I wonder if I'm starting to feel motivated...
+---------------------------------------------------------2000/8/30
+◆Pix0003.lzh (25Kbyte)
+Oh, looks promising so far.
+Let's hurry up and get it all in order.
+---------------------------------------------------------2000/9/5
+◆PixMap.lzh (25Kbyte)
+Map editor done.
+Plus the associated data format☆
+---------------------------------------------------------2000/9/10
+◆PixMap.lzh (25Kbyte)
+Got a bug report from BA2.
+*sob sob*... v1.1
+---------------------------------------------------------2000/9/15
+◆Pix0101.lzh (22Kbyte)
+Text Script.
+Working on a module to display characters.
+---------------------------------------------------------2000/10/4
+◆Pix0102.lzh (23Kbyte)
+Text Script. [TL note: Henceforth 'TSC'.]
+For now: clearing, backchanneling, and closing. [TL note: likely referring to <CLR, <NOD, <END]
+If the dialogue writing turns out to be lively, I'd like to make a visual novel.
+---------------------------------------------------------2000/10/6
+◆Pix0201.lzh (18Kbyte)
+Moving around the map with the arrow keys.
+Looking at it, "Ikachan" comes to mind.
+But the code's a lot cleaner than back then.
+---------------------------------------------------------2000/11/5
+◆Pix0202.lzh (21Kbyte)
+Added collision detection with walls.
+And sound effects too while I was at it.
+It's been a month since I made the TSC, huh...
+---------------------------------------------------------2000/11/6
+◆Pals.lzh (16Kbyte)
+Tool for managing 16/256 colour palettes.
+It turned out pretty idiosyncratic/for my personal workflow,
+so I don't expect it to be very versatile...
+There probably wasn't any point in uploading it.
+---------------------------------------------------------2000/11/10
+◆PixEve ver.1.0
+An event layout editor I made after working all day.
+Despite making this tool, I'm a little worried.
+I went ahead and settled on this,
+despite not really knowing what I'll be putting in the game, haha.
+I don't think I'll be uploading this.
+---------------------------------------------------------2000/11/15
+◆Pix0203.lzh (22Kbyte)
+Displaying a hundred NPCs after the player character.
+And collision detection with walls on top of that.
+The module is exactly the same as with the player character.
+Progress is proceeding straightforward but tediously...
+---------------------------------------------------------2000/11/18
+◆Pix0204
+Making the player character jump.
+It's just jumping with horizontal motion, but it took all day.
+This is the charm and essence of action games, after all.
+If this part isn't done well, people will get too bored to clear the game.
+---------------------------------------------------------2000/11/25
+◆Pix00205
+For now I've made enemy characters jump and wander around too.
+---------------------------------------------------------2000/11/26
+Retouching one aspect of the player character's jump.
+I made it easier to get into a 1-tile-wide gap by making a small jump.
+The controls feeling good is vital to action games.
+Taking another look at the event data format, PixEve ver.1.1.
+For now I just made sure it read the event layout files.
+There's no collision detection on the NPCs or the player character yet...
+Wait, it's 3 o'clock already?!
+---------------------------------------------------------2000/11/29
+Did collision detection for sloping ground.
+In doing so, the need arises to wholly rework the collision detection of walls too.
+In these areas, I can't make the level according to the specifications document.
+"The incident isn't happening in the conference room!" is what this is like. [TL note: this is an iconic line from the movie 'Bayside Shakedown'. Context: a cop on the scene facing a time-sensitive situation is frustrated about having to wait for orders from the bureaucratic management.]
+There were a lot of bugs too, but for the time being, I think I've dealt with them all.
+---------------------------------------------------------2000/12/01
+◆Organya Playback Module
+To make the game able to use Organya, I'm pulling out a playback module.
+And while I'm at it, I'm making it so it's easier to incorporate.
+Sorry about only writing down superficial aspects of the technical things.
+"What kind of person writes about stuff like this as their object of study?"
+is what you might be thinking...
+---------------------------------------------------------2000/12/03
+◆Pix0206
+I did collision detection for the NPCs, and made it so you can ride on top of them.
+Using the ↑ arrow key, you can face upward...
+The BGM is playable now, but I won't rush things here.
+---------------------------------------------------------2000/12/04
+Added TSC（Pix0102）
+Thanks to that I can pretty much display messages now.
+↑ button to inspect, to inspeeecttt! ...like that.
+---------------------------------------------------------2000/12/05
+I made it possible to move to other maps using TSC.
+Also reduced the frequency of memory allocation in the function's working.
+This was to avoid possible swapping... [TL note: not actually too sure what he means here, maybe a programmer needs to weigh in]
+---------------------------------------------------------2000/12/07
+I made fade-in/fade-out [effects].
+With this, movement to another map is now smooth.
+I incorporated it into TSC,
+yet the source [code] ended up being done in a beautiful and easy way, unlike what I'd been doing so far.
+I also tried drawing the protagonist with a tablet.
+It's the current design, but it's still based on Pixel's mood in the moment~.
+---------------------------------------------------------2000/12/08
+I'll make a habit of putting up progress screenshots.
+Today I fine-tuned some small details.
+Things like the margins on the text display area...
+I really gotta set up the shop system next, though...
+Making things like that intuitive is... difficult.
+---------------------------------------------------------2000/12/12
+When I thought about setting up the shop system,
+I realised the item system needs to be finalised before that.
+Though you could say that's obvious, and, well, it is obvious.
+But, this situation of not yet knowing what sort of item might come up...
+Anyways, for now I'll try making the item screen.
+---------------------------------------------------------2000/12/13
+More or less done with the item screen.
+I've also made it so you can rearrange, equip, or throw items away.
+I also added the connection from it to the main screen.
+What I have lined up right now are stuff like electric bugs, or Ame's choker...
+Of course, it's a bit surreal to have so many borrowed items before release.
+[TL note: 'electric bugs', i.e. Monema flavescens larvae, are a kind of venomous caterpillar.]
+---------------------------------------------------------2000/12/14
+Added to the collision detection with tiles. (Water)
+Also, starting to work on the cullet.
+By cullet I mean stuff like explosions, fragments, bubbles, etc...
+Effects that aren't directly related to the gameplay itself.
+The word "cullet" refers to glass that is made into shards to be recycled. [TL note: death particles of early enemies looked like shards of broken glass.]
+Pixel just felt like calling it that.
+---------------------------------------------------------2000/12/17
+I'll attempt to add support for gamepad (joystick) input. Seems unexpectedly simple.
+One important question arises. Right now, I'm using something called SmartGrip,
+but will other controllers have the same button layout?
+And so, I have decided to gather information using Pixel-Online.
+---------------------------------------------------------2000/12/19
+For now I made sure you can shoot bullets.
+Also, a visual effect appears when it hits a wall.
+The bullet comes out and when it touches an enemy it disappears. A fundamental of gamedev. Really feels like I'm working at a job now.
+After this point there'll be a lot of stuff to work on that'll make this job-like.
+Well, I guess that's unavoidable.
+Speaking of unavoidable, the pixel art...
+I have a feeling that'll be the most tedious, time-consuming thing.
+---------------------------------------------------------2000/12/22
+Introducing a new character.
+I'm calling them "Mimiga."
+[TL note: it's not clear whether this is singular or plural.]
+---------------------------------------------------------2000/12/24
+◆Pix0207
+The version code is finally 0207.
+I tried drawing a bit of a map I'm still planning out. 
+I wonder if I'll make this the start point... It's really just a bit, though.
+---------------------------------------------------------2000/12/25
+Drew a new character, the "Fire Soa".
+I tried putting them in for now, but there's not collision detection with bullets yet.
+Made vertical fade effects. I'd already done horizontal earlier so this was easy-peasy.
+I should start building up the world, in accordance with the scenario (?) [TL note: the parenthetical question mark was in the original text, after the word 'scenario'. Perhaps he's not sure whether he's using the word properly.]
+Until the core comes into view, it's fine if the pixel art is still rough to some extent.
+[TL note: Not sure what this means. Unlikely to be referring to the Core from the final game.]
+---------------------------------------------------------2000/12/26
+Finally made it so you can defeat enemies. Still don't have sound effects though, huh.
+Putting that in makes the game really feel good to play...
+If you end up putting in the appealing stuff right away, you'll lose interest by the time you finish.
+There are a few reasons why a game might not get finished,
+(1) The dev's ability isn't up to the mark.
+(2) Losing sight of the goal.
+(3) Giving up.
+and such...
+Not having enough time, or falling ill,
+are not such big problems, I think. (Personal experience)
+[TL note: Pixel developed Ikachan at least partly while he was hospitalised for tuberculosis.]
+---------------------------------------------------------2000/12/27
+Made it so the player character can take damage from enemies.
+I'm planning to use the same health point system as in Ikachan.
+That's it for today...
+---------------------------------------------------------2000/12/28
+Rethinking the Fire Soa's animation.
+It didn't quite look much like fire.
+Animating fire is harder than I thought.
+---------------------------------------------------------2000/12/29
+Added another weapon. (Doggy)
+Added damage-taking expression to enemies. Got rid of the flashing, and made it so they shake instead.
+I'm writing vaguely, but technical alterations basically keep happening,
+so I won't go into too much detail.
+---------------------------------------------------------2001/01/01
+Starting again after a while. But not much progress.
+Redrew the bullet graphics. 
+Enemies turn into money when defeated.
+But this money just spins around in place, 
+Next is making the money bounce around... that's what I'd like.
+---------------------------------------------------------2001/01/05
+The money is bouncing. You can pick it up now.
+Thinking about the currency name. Gold? Yen? Dollars? Ribbits?
+In the past there was also Dorayaki. ...2600 Dorayaki. [TL note: Dorayaki is a sweet pancake filled with red bean paste.]
+For now I just twisted COIN into CION and left it like that.
+I've made 1 Cion and 10 Cion coins. Also added a display for how much money you have.
+Made enemy-specific flags. These are evaluated upon death.
+The functions and methods are multiplying... I might be able get things under control soon enough, though.
+To prepare for events, I added a module that clears cullet/bullets.
+Added a health-restoring tag to TSC.
+---------------------------------------------------------2001/01/06
+Did up items as NPCs.
+Also, "?" like Super Mario.
+---------------------------------------------------------2001/01/07
+The items' NPC representation is (for now) a treasure chest.
+Made the weapons' ammo limit effective.
+Added a tag for obtaining items.
+Trying to deal with the case where you have too many items.
+Something like "You are carrying too many items. Please discard something."
+Made it so that once you pick up an item it doesn't appear again.
+Added a new character, first character that can attack (Jiro)
+It's starting to feel like a game☆
+In connection with that, I also added trigonometric functions. Like the so-called arctangent.
+For this I reused something I had made earlier.
+Updated the event editor to v1.3.
+---------------------------------------------------------2001/01/08
+This isn't related to the game, but I tried messing around with screensavers.
+---------------------------------------------------------2001/01/09
+This really isn't related to the game, but I'm researching screensavers.
+I want to use DirectX, but it won't work out well.
+As for gamedev, I did collision detection for slopes and bullets, which I had forgotten about.
+By accident, there was a bug that happens when you ascend a sloping floor,
+but with this I think it's serviceable.
+---------------------------------------------------------2001/01/10
+I made the next map all w h i m s i c a l l y. [TL note: I don't think this is a reference to the whimsical star, he's just using the word normally. But he did space it out like that. ...Whimsically.]
+I couldn't adjust the palette, so I gave it a really Famicom-like colour scheme.
+Regarding the palette, I want to be particular about it, so I'm putting it off.
+Development from here on out... For now, while deciding on a general outline for the game progression,
+it would be nice to more or less continue making the maps (stages).
+...That's what I'm thinking now.
+---------------------------------------------------------2001/01/11
+The map I made last time isn't very good, I don't quite like it.
+Maybe it's because of the colours, I made it so I can assign the map's palette.
+Even so, I feel like something's off...
+For the time being, I decided to introduce a new enemy character. (Hopper)
+About eight of them jump out and attack you though, it's kind of desolate.
+I should make sound effects too, huh.
+---------------------------------------------------------2001/01/13
+Lately, I haven't been able to focus on development.
+Ever since I started trying to make maps in accordance with the scenario,
+I've been thinking "Hmm, that's not quite right..." for about... 5 days now already, huh?
+So far money only came in 1 and 10. Today, I made 1, 3, 8, 20, and 50 Cion coins.
+With this, I'm thinking I should make [different enemy] characters that net you a deficit or a surplus.
+I added "Money" to the enemy parameters.
+Also drew a bit of map 1's tileset.
+---------------------------------------------------------2001/01/18
+I made the shop system for now.
+Feels like I just copied the item selection system and made some changes.
+When making the shop,
+I added scripts for "Checking available money" and "Decreasing the money".
+It was simpler than expected. With this, I wonder if the system that was just an outline has become complete.
+---------------------------------------------------------2001/01/20
+The screensaver I drew a while earlier-
+I found some documentation on how to make it with DirectX.
+I made it! A smooth, fluid screensaver☆
+Well, with that, I'll leave the screensaver be.
+More importantly, the game I'm making right now, I...
+---------------------------------------------------------2001/01/22
+For now I dropped the map I wasn't happy with.
+To go as far as to make a decision like that on something I spent time making,
+that is how I am serious about it this time around.
+In its stead, today, I added two maps (if only a rough outline).
+These were hollow maps without any substance in them.
+---------------------------------------------------------2001/01/23
+◆Pix0208
+I'm starting to lay the characters out for real now.
+Added a tag for shifting focus to NPCs.
+This was there in Ikachan too, huh.
+In the "It's him! That's the guy who was extorting food from the storehouse!" scene, if I remember right. [TL note: Pixel recalling this scene in connection with the camera focus command is such a mood, because I thought of the same thing. It really is a striking example of its usage.]
+After that a tag for changing NPCs,
+and a tag for event jumps based on NPC flags.
+Added Door (an NPC).
+So, things are going juuust peachy☆
+---------------------------------------------------------2001/01/25
+To commemorate going all out, I'm upgrading the development code to 0208. 
+Pix0207 lasted a long time...
+Today I established the first shop (?).
+It sells just two weapons. For now I actually made them similar in price.
+Added categories for "Figure", "Price", and "Ammo".
+The focus I made yesterday, I now made it so you can adjust the speed at which it focuses on a character.
+Added a new character for the shop (?). (Monk)
+---------------------------------------------------------2001/01/26
+Today, I sorted out the NPC palettes,
+and made the Fire Soa orange.
+I tried drawing the item figures properly. (But just 3)
+I drew drift ice, drawing transparent things in pixel art is fun.
+Also, save points and health refill points as NPCs.
+An event that uses the drift ice. Arranging NPCs in the map "Mimiga Hideout".
+Also working on a BGM in Organya. (Mimiga's Theme?)
+It's something I made yesterday, but I didn't like how the latter half turned out, so I erased that part.
+---------------------------------------------------------2001/01/27
+Adjusting the cullet palette.
+I tried simply putting in the sound effects and BGM,
+and maybe it's because it was silent so far, but there's this strong lack of presence. 
+...Not good.
+I fixed the bug with the sloping floor, but another bug seemed to pop up, scary.
+I tried drawing the very first boss (?).
+The difference from the other characters is that... it's a little bit bigger.
+This is unrelated, but I think Chukazanmai's Mapo Eggplant is delicious.
+[TL note: Chukazanmai is a line of instant noodles.]
+---------------------------------------------------------2001/01/28
+January is over. I want to finish it by summer without fail.
+Today, I tried animating the boss I drew yesterday.
+To deal with large characters,
+I needed to tweak the NPC collision detection module.
+Maybe it's because I'm taking my sweet time on the BGM, but it lacks impact.
+I tried putting in a sound for walking. And for jumping and landing.
+Hmhmm. It gives some depth of character, that's nice.
+I've done and redone the first map dozens of times by now, and I've all but had enough of it already. 
+This is unrelated, but today too, for supper, I wolfed down some Chukazanmai Mapo Eggplant.
+Also, incidentally, a brand of orange juice called 'Wakayama' is my favourite.
+---------------------------------------------------------2001/01/29
+Yesterday, while I was watching Chinese Ghost Story,
+somehow I lost track of the time and the day passed by, so I took a break from gamedev.
+Today I made some music for the boss that would suit it, (Gravity)
+and also added a sound effect and stuff for its attack.
+It really is more exciting with a BGM. I'm relieved.
+As for the boss, I'm thinking I should make a health bar for it later.
+Ah, January's coming to an end...
+---------------------------------------------------------2001/01/31
+I drew a tileset for the next planned map while I was on the phone with BA2 and had some time.
+I wasn't quite decided on what sort of thing to draw,
+but it turned out pretty good.
+---------------------------------------------------------2001/02/02
+Today I accompanied my manager to the cultural centre.
+It came all of a sudden and it's been a while, so the exertion was a bit much and my back hurts. Ah, aerobics is a funny thing.
+Though that's not related to development.
+I started work on another map today.
+The map that will be the main map according to the current plan, it'll be spacious, but I'm not decided on the overall structure.
+But you can't just say it's supposed to be a spacious map and so build it in a perfunctory way.
+If you make a map with the 'spacious' theme in mind, you're prone to end up widening it meaninglessly.
+I want to be careful about that
+---------------------------------------------------------2001/02/03
+I measured my fitness level on an exercise bike. It was 'Very poor'. [TL note: 'Very poor' was written in English. Perhaps a direct rendition of the reading on the bike's display.]
+I'm digressing again, huh.
+I added an NPC today. (Provisional name: Kill-kill)
+If I had to say, it melds in with the background,
+but if you slow down even just for a bit, then... Tee-hee-hee. [TL note: Sandcrocs?]
+Don't expect *too* much, though.
+---------------------------------------------------------2001/02/05
+Progressed just a little on preparing the large map.
+Revised the Kill-kill's movement a little.
+Uploaded images that put my game development on display.
+---------------------------------------------------------2001/02/06
+Drew an NPC. (Ms/Mrs)
+Tried redoing BGM.
+Before I knew it it was 3 o'clock.
+Composition takes a lot of time.
+---------------------------------------------------------2001/02/07
+Animated an NPC. (Ms/Mrs)
+Made a map for this character.
+It's plainer than I thought... I should really make a lot more characters...
+Added a new weapon (Fireball).
+It's like in Super Mario.
+---------------------------------------------------------2001/02/08
+Deliberating a bit on the movement of Ms/Mrs.
+Regarding enemy collision detection, I made it so you only take damage when it makes contact while moving toward you.
+It's already 3 in the morning, but I'm getting hyped up,
+I'm super happy. ...Though my head hurts a bit.
+Laid out a few more enemies. あわないと思っていた音楽も、
+今は合っているような気がした。[???] [Songs I was thinking I had not encountered, I was getting the feeling I was encountering them now.]
+---------------------------------------------------------2001/02/09
+I tried redoing the last solo portion of the main BGM.
+It's got something of a fresh feeling now, but it's still a bit weird.
+Sigh. Time really flies when you're making music...
+The song is only about 3 minutes long, but revising one section means listening to it over and over, which is a drag.
+---------------------------------------------------------2001/02/10
+Fixed a bug where you could get stuck in a wall when pushed by an NPC.
+Added an afterimage to shots. It's a bit flashy now.
+Added a new weapon. (Blade)
+Foudn a bug with shot collision detection where walls could attract the shots, and fixed it. 
+Fixed the coordinates of smoke between the shot and the NPC.
+It might be because I suddenly felt thirsty and gulped down some vegetable juice,
+but my tummy feels uneasy... Bleh.
+---------------------------------------------------------2001/02/11
+Made a new map.
+Added two NPCs. (Signboard, Copter)
+Somehow or other I managed to get it to work by just sort of pounding away at it,
+[but] I want to do something about this situation.
+---------------------------------------------------------2001/02/12
+Somehow I feel like I've been zoning out since yesterday.
+This and that happened, and my bike went missing. It happened when I was with Namo-san (?).
+Anyways, getting back to gamedev...
+Today I set up a plowing effect to the Blade to make it more blade-like.
+Man, the Blade is way too strong. It should be fun to use.
+Added an event item. (Sabiki) [TL note: A sabiki is a kind of fishing lure.]
+Then, I decided to add a function to the script where an NPC turns into an item,
+but I should really get to sleep for today. It's already 3:03...
+I'm thinking of changing the name of the Premiere gun to 'Frontier'.
+---------------------------------------------------------2001/02/13
+I made the NPC-to-item script I mentioned yesterday,
+and put it in the game. It ran quite well.
+Making a minor puzzle-solving section.
+Development is satisfactory, but progress is slow. I'd like some more time.
+But it hasn't gotten to the point where I'd spend a day off on gamedev.
+I'm noticing some things here and there that could use improvement. (Like bits left blank that I mean to colour with black) [TL note: Cave Story treats pure black in spritesheets and such as transparent]
+[Cleaning up that stuff] Should be good for passing those little pockets of time.
+I'm going to bed for today already
+---------------------------------------------------------2001/02/14
+After getting off work, my manager dragged me along to do aerobics until 10:20 PM.
+Today the focus was on muscles and we worked out with barbells.
+The muscular gym owner was cheerful and pleasant... Didn't give off a bad feeling.
+Back to gamedev, I made a new, 'considerably strong' weapon. (MIS)
+This one too is really fun to use.
+I tried putting in a frame-shake effect for when it hits the wall,
+but when you use rapid-fire, it gets really disorienting. To the point I actually felt like throwing up, so I got rid of it.
+My eyes were seriously shaking... Bleh.
+Also, lately I keep finding myself enjoying techno,
+so I tried redoing the BGM, but it doesn't sound that good. (Rejected?)
+I'll leave the BGM as is. ...But I'm getting tired of it.
+---------------------------------------------------------2001/02/16
+I tried thinking the scenario through carefully.
+When I start thinking it out, no matter what I do, all that comes to mind is this really dramatic stuff,
+and when I try putting it in the game, the result is unnatural and forced,
+and it ends up feeling like "Something's not right...".
+The game I want to make isn't a 'movie', it's a 'toy'.
+Instead of making a grand spectacle where I model characters after popular works and pull out all the stops in the latest computer graphics technology,
+I want to make something like a hobby horse, or a bamboo dragonfly, or origami... or something like that, nothing more. [TL note: A bamboo dragonfly is a wooden propeller-shaped toy that is rotated between the hands and released into the air.]
+Rather than getting immersed in and carried away by a scenario that someone else came up with,
+I think it's best for the player to just be aware of the plot, and have fun and play of their own will.
+So on that note, gamedev did not progress today.
+---------------------------------------------------------2001/02/17
+Today I didn't have enough energy to mess with the programming,
+so I tried drawing a character hoping my creative appetite would return.
+This sort of thing might contradict what I was writing yesterday,
+but I think the self-satisfaction of following the creative process and making something satisfactory is important.
+As well, with no obligations to do this,
+I'm pretty much wasting time and effort to make something just for 'people to enjoy'.
+And it doesn't hurt to get to draw things I like every now and then.
+I drew Su- as the character scheduled to make an appearance [next?].
+---------------------------------------------------------2001/02/18
+It's very small, but I added a map. (Connecting Route 1)
+After making the drumset quieter, the main theme that I wasn't quite happy with lately,
+it started sounding just right, more than I expected it to.
+---------------------------------------------------------2001/02/19
+From midnight right till morning I was at work, I wanted to make use of the time while it was compiling so I had a go at composing.
+I haven't decided on a title yet, but the atmosphere of it is similar to "Ikachan".
+Actually, it's even closer to "Esper Boukentai" on the Famicom...
+---------------------------------------------------------2001/02/22
+I made the map and boss part 2 I had been thinking about at work.
+It was an application of what I did last time, so I was able to do it relatively quickly.
+The thing that allows for an easy victory is also effective. Nice, nice.
+But that's all I did today.
+I carried the laundry that had been piling up to the laundromat (it was raining today),
+and it's already 4 o'clock. Have to go to work tomorrow...
+---------------------------------------------------------2001/02/23
+Had work today even though it's Saturday.
+I was roped in to help on a project that was almost at the deadline...
+Well, to put it simply, I did a great job.
+I ended up making a song while on break. The company's pretty relaxed about this sort of thing, I guess.
+In the style of the aforementioned "Esper Boukentai". Also, the boss music turned out pretty nice.
+---------------------------------------------------------2001/02/24
+I'm about halfway done with the event for the second time you fight the boss.
+Like Su-+bubble, or Away, or... (As for what exactly, you won't hear it from me yet) [TL note: 'Away' was transliterated English. No idea what it means here]
+If you ask "Why only halfway", it's because all I could decide on was really vague stuff.
+If you take a thought that just sort of popped into your head, and expand that into an elaborate event, you'll end up with a Unique Program. [TL note: 'Unique program' was transliterated English. Probably a funny way of saying 'weird stuff']
+So if possible, I want to minimise that happening. (Important point for completing [the game])
+Ah, I finished one key-related event. (ミス) [Ms. or mistake???]
+Also, made a bit of progress on the central map (the one I consider the biggest).
+I haven't updated in a while, so I put up just one more image publicly.
+Yeah. Somehow, as I read this, the text became harder to understand...
+---------------------------------------------------------2001/02/25
+Added a map. (X)
+It's a vertical map where you need to use your head a little bit. I'm not yet sure where to continue from here.
+Regarding the scenario, today I tried thinking of the antonym of 'space' but couldn't come up with anything.
+It's been half a year since I started keeping a development diary.
+Looking back on the diary, I'm noticing a lot of pointless actions.
+I spent a lot of time fussing over minor details.
+It really came together little by little... Is the impression I'm getting now.
+But I do believe I didn't force myself, and did what I thought was interesting.
+Even so, I'm aiming to finish in summer,
+so I want to raise my development speed a little.
+I would kindly ask you to look at the long term here.
+---------------------------------------------------------2001/02/26
+I drew the 'stone statues' that decorate the entrance of the stone statue map. Thought about the movement of the event character.
+There was that one time in "Ikachan" where I had a fade-out and just changed its coordinates, but...
+Saying "Let's meet later" while going on ahead first was a bit unnatural.
+The event I'm making this time won't have that feeling.
+Although, it's difficult to make a character that follows you with its own jumping and action.
+Rather than going on ahead first, it's more natural to say "Come meet me later". Or so I think.
+Although it is also natural to completely erase the field map in certain cases...
+Added a weapon. (Bub1)
+---------------------------------------------------------2001/02/27
+Drew one of the basic 64x64 tiles for the Stone Statue map.
+Planning to put an instakill character in here. I should proceed carefully.
+And then tinker with Connecting Route 1... Just a bit.
+It's 3 o'clock already.
+When I see people who work a lot, I think, "Man, I'm doing just fine, aren't I?".
+---------------------------------------------------------2001/02/28
+I continued work on the green tileset I made yesterday,
+made a map, and linked it into the game. (Sand)
+If the kinds of maps (at present 4) start increasing,
+we'll have cliches like "an ice stage where it's all slippery".
+Although if it makes the game more fun, I'd want to adopt it. (No such plans currently)
+It gives you this "Indeed[, makes sense!]" feeling.
+Though this is an aspect in which I'd like to restrain myself as best I can...
+---------------------------------------------------------2001/03/01
+A pro programmer joined the company.
+All of a sudden I had to stay over at the company, and will have to come on Sunday too.
+It's not that payday is approaching.
+Apparently they want to do something different on Monday.
+As for me, I grumbled "I'm sleepy..." and set up the new computer I got.
+I was wondering, will this really be alright... (-was this topic too gloomy?)
+
+Right, right, gamedev.
+So far I'd been using one image for one NPC,
+but doing it this way makes palette management a pain, so I put a bunch of characters in one image.
+Of course, I'll have to make changes to the system too.
+I also tried brightening the colour of the Soa a bit.
+But that's all today. It's already 6 a.m. of the 3rd, I'm going to sleep.
+---------------------------------------------------------2001/03/02
+"Lately, the days have been going by real quick"
+I've been saying this since last year, but when I think about it, as much as three months have passed.
+Until a little while ago I'd be like "Before I knew it, a week's gone by",
+but at this point I'm more like "Before I knew it, payday arrived".
+I went to bed at 6 a.m. today and woke up at 6 p.m. Kinda funny.
+Well, whatever.
+
+I worked on the game from late at night till the morning of the 4th,
+added 6 kinds of NPC in total (roke x2, gurin x2, chio, rokemuri) [???] [TL note: 'roke' is probably 'rocket', since 'rokepa' was used later and is probably 'rocket parts'. 'rokemuri' could be a portmanteau of 'roke'+'kemuri' meaning 'rocket smoke'.]
+and roughly positioned them. The instakill character is probably a bad idea after all.
+Stringraphy [TL note: This is a niche musical instrument consisting of long silk strings stretched between paper cups. This word was just inserted here, no fullstop, nothing. Not sure why]
+---------------------------------------------------------2001/03/03
+Today I worked a bit on some staging and direction aspects.
+The Mimigas were just standing around, so I gave them some shovels to give the scene a bit of a lived-in feel.
+And while I was at it I gave them some action too...
+When I add sound to the shovels, it feels pretty nice.
+Added two items. (Rocket Parts, Vital)
+After that Kakehi Kouji showed up, [TL note: A friend's name, maybe? This was written in katakana.]
+so I had Hayashi Rice today after a long time. It was good. [TL note: Hayashi Rice is rice with a stew made of sliced beef with onions and mushrooms.]
+---------------------------------------------------------2001/03/04
+Today, someone from the same firm suddenly (?) quit.
+Apart from that, was gifted a PlayStation. Though no software for it yet... [TL note: Not sure who got the PlayStation, Pixel or the aforementioned guy who quit?]
+This isn't honestly a development diary, is it.
+To make a long story short, I was dragged along for a Body Pump workout, and treated to omurice afterwards,
+I guess you could say a lot happened.
+---------------------------------------------------------2001/03/05
+I'm super sleepy. Feels like the fatigue from yesterday is still there.
+But when I tell myself "Just go to sleep already", I think "I'll just work a little bit longer",
+and I made the health bar for the boss. It was simple enough, but it's already 2 o'clock. Going to bed now.
+---------------------------------------------------------2001/03/06
+◆Pix0209
+Recently, I was finally able to put my business card to use. 
+Today, the 'handing over your business card' scene happened with a new client,
+but the embarrassment of holding such a tiny piece of paper with both hands is something I will remember.
+And then there was the whole using both hands to receive [the other's card.]
+I'm not sure after how long I'm supposed to withdraw my hands.
+When I couldn't take it any longer and started to pull one hand back, an army of seniors yelled "Hey!" at me.
+My first ever business card exchange ended in failure...
+
+Well that's whatever, back to gamedev.
+Added weapons today. (Dog Vulcan and Mis2). I'm not too sure of the quality.
+Prevented events from spawning within another event.
+Altered the player character's colour for a change of pace.
+I wasn't able to make much progress...
+Oh, right, after that I tinkered with the BGM just a bit.
+---------------------------------------------------------2001/03/07
+Making action game levels makes you use your head a lot more than I thought it would.
+If you just lazily line up some tiles the level will be done,
+but it's a waste to pointlessly make a level that has a weak presence.
+If you don't make the intentions of the level's design clear to the player,
+they'll play through it without really feeling anything, which is a lonely thing to happen.
+
+Instead of focusing solely on the playability, the rooms should feel good. 
+Even in the case where the player's head doesn't reach the ceiling,
+how high the ceiling is will change how the player feels when jumping.
+I'd like to give this sort of thing at least some consideration.
+
+I added three NPCs today. (Fire, Bucket, Fishing)
+All pretty much used for events.
+Lately, the number of maps has been increasing for no reason,
+and when I decided to think about the details of the contents,
+I made a module that makes [the map] scroll and follow in the direction of the player character.
+Although, I'm wondering if I should get rid of this...
+---------------------------------------------------------2001/03/08
+What did I do, I wonder...?
+---------------------------------------------------------2001/03/09
+I played Klonoa.
+---------------------------------------------------------2001/03/10
+Consolidating some halfway-done events. (Boss 1, Item message, Su-)
+Trying to reach a proper balance between cost and ammo.
+Right now, for debugging purposes, I'm carrying a lot of ammo right from the start,
+so it's hard to see the value of strong weapons...
+...It doesn't seem like this is the right stage to be finetuning this balance.
+2nd shop is open. Arranged three kinds of flowerpots in the main map.
+It's more lively now.
+---------------------------------------------------------2001/03/11
+I've just been working on one event, and it's been taking almost a week now. Unfortunate.
+If you get absorbed in this stuff, there's no end to it,
+so I was just trying to do the minimum, but...
+Lately, I haven't been able to get off of development before 2 a.m.
+Was it bad to just laze around on weekends?
+No, it should be fine to take a break on the weekend. It's fine, right?
+With that said, while I'm not doing the details yet, I continued progress on the event.
+Usually I'm at a standstill because I can't decide on the creative direction,
+but with this event, I was able to decide the direction - and yet, progress is falling behind.
+I wish I had more time...
+---------------------------------------------------------2001/03/12
+Continued working on the event today. (rouke Su) [TL note: Could be a typo for Rocket Su-...?]
+And made one weapon stronger. It sure is more fun when they're stronger, after all.
+Made a pointless item (永賞) [???]
+Also a pointless signboard and stuff. I say that, but it's fun [to make]...
+Unrelated to gamedev, but for today's dinner I had some salted salmon I received at the office.
+I haven't been able to cook for myself on weekdays lately, but I boiled some rice.
+I live alone, so I just start digging in right in the kitchen.
+The salmon was bony, but it was good, I think.
+Is this a level down in lifestyle?
+---------------------------------------------------------2001/03/13
+Added some events to the main map...
+There's some dialogue on the worldbuilding... Perhaps wordier than expected, though.
+I'm wondering if I should get rid of it. It's a bit like a signboard...
+Of course, there's none of the "You should equip your weapon" or "This is Ukulele Town" or any of that, though.
+Well, until the game's done, I guess I'll figure something out. (Now that I've brought this up, there'll be no end to it.)
+
+Not that I made that much progress today,
+but it's past 2 o'clock and I'm going to bed.
+I'm not getting enough sleep these days, if something happens with my health...
+---------------------------------------------------------2001/03/14
+My bike got stolen a few weeks ago.
+Today, I received a letter about retrieving an "abandoned bicycle".
+Even though I just bought a new one recently...
+Feels like my biorhythm is off.
+---------------------------------------------------------2001/03/16
+Gamedev's stopppped.
+---------------------------------------------------------2001/03/17
+I'm thinking real hard but it still doesn't seem like I'm progressing,
+but I still started making the next map... (Q Sand)
+I thought, let's do something interesting, but no ideas are coming to mind.
+---------------------------------------------------------2001/03/18
+Worked on the system after a long time.
+I added the 'flowing' function that was also present in "Ikachan".
+Putting it in the new map now...
+I wonder if I should put lots of treasure chests in this map.
+Although, if you try to squeeze all you can out of the versatility that comes with making action games,
+their development ends up resembling each other too closely. I hope to avoid having the player feel that way.
+I'm playing the techno-ish music in the new map, but the development and expansion doesn't look too good.
+---------------------------------------------------------2001/03/20
+Tinkered with the map from yesterday.
+Haven't started putting in the NPCs yet.
+Actually, the whole deploying NPCs thing just slipped my mind.
+In other words, the origin of that "something's missing" feeling I'd been having
+was literally forgetting that NPCs exist. I'm such an idiot...
+The Organya format isn't really restricting the sound of the techno-ish song.
+The sound was good on a free speaker at the office. (Or should I say, I liked it.)
+Even though the one I have was 12000 [yen]...
+Drew an NPC (Egg). I drew it kind of gross-looking...
+---------------------------------------------------------2001/03/21
+My manager invited me over for a meal today.
+Their place was a bit chaotic, but somehow it was kind of fun...
+No progress on development. I'm tinkering with the techno song,
+but I probably shouldn't force making it longer.
+---------------------------------------------------------2001/03/22
+Drew an NPC. (Dev) [TL note: 'Dev' written in English, as an abbreviation of the NPC's description/name, and (likely) unrelated to 'development', game or otherwise. The counter word used here implies it was something like a small animal]
+---------------------------------------------------------2001/03/23
+Went to pick up my bike that had got stolen.
+I got a ride on the way there, but cycled back.
+I'd thought it was far, but I arrived in the blink of an eye.
+Lately, "long" stuff has been feeling pretty short,
+and "far" stuff has been feeling pretty close. ...Am I getting old?
+
+Coming to gamedev, I added two NPCs. (Egg, Dev)
+While I was at it, I made some changes to the Green Monster too.
+Arranged them in the new map.
+Next I should really think about what to put in the treasure chests...
+---------------------------------------------------------2001/03/24
+Added a new weapon. (Bu2)
+There is a similar weapon already but this one is easier to use.
+There'll be people who enjoy the differences, blah blah blah...
+I was in the shower when I was thinking, let's put this thing in a treasure chest.
+Today was kind of boring... Even though it was a holiday.
+---------------------------------------------------------2001/03/25
+The red NPCs are pretty tough, so I made them weaker and added more of them.
+Also, I wasn't feeling very motivated and made a small map. (Monk)
+There's a guy who opens at the office, and then there's me who stays behind at the office.
+Yeah, I'm in a hurry... [TL note: Presumably to go home.]
+---------------------------------------------------------2001/03/26
+Made connections to yesterday's map and added an NPC.
+Added another shop. There's a lot of room left for decoration.
+I realised I'm spending a lot of time on minor detailing and decoration in the latter section.
+---------------------------------------------------------2001/03/27
+Today I fiddled with the techno song while feeling irritated.
+On the whole it's kind of dark, so I want to make it more bright and cheerful.
+Still unclear if I want to use it in the game I'm currently making.
+---------------------------------------------------------2001/03/28
+Made a 'Y' map today. As always, I'm leaving the details a mystery.
+With "Ikachan", the movement itself was unique to the game,
+but this time you're a typical, land-dwelling organism(?),
+so basically you press the left and right arrow keys to move.
+Because of that, I really need to give a thought to the various different ways the stage can be set.
+It's going to be hard to surpass the level design of my previous work.
+The techno song sounds brighter and nicer now.
+Though the melody isn't all that techno anymore...
+Finally, this is unrelated, but I don't feel I'm doing too well at my job...
+---------------------------------------------------------2001/03/29
+Connected the 'X' map/Snake map to the 'Y' map.
+That irritated feeling is still there, a little.
+It's not a bad feeling. ネコポン64%ぐらい。[???]
+---------------------------------------------------------2001/03/30
+Modified one section of the tileset module.
+There were things like 'slope' and 'damage',
+and I added 'water' as an attribute to these.
+That said, I thought it would be simple, but with 'water slopes' and 'water damage',
+the number of attributes has almost doubled...
+Right, I should make an underwater stage next.
+---------------------------------------------------------2001/03/31
+I was feeling sleepy so I slept all day.
+---------------------------------------------------------2001/04/02
+Changed the BGM for the map I'm currently working on.
+Added a save/load function.
+I want to reconsider the dialogue for the NPCs in the central map.
+I haven't started on the underwater map yet...
+This pace of development is going to be a problem. Focus, focus...
+---------------------------------------------------------2001/04/03
+Apparently it's Trans Day today.
+I recall an acquaintance whose birthday is on the 4th saying he doesn't like that...
+I got a "HELLO KITTY Magic Memo Sheet" as a freebie with a box of cornflakes,
+and I actually really took a liking to it.
+To the extent I'd probably buy it on its own too.
+But to be honest, I like brown rice flakes more.
+I just started on the next map, the underwater one, but it's turning 2 o'clock so I'm going to sleep. 
+---------------------------------------------------------2001/04/04
+Connecting yesterday's map. (Tie2/Riv)
+And added two more NPCs. (fifty)
+These characters are deeply involved and will become [used for] quite a few events.
+I made it so they would react when coming into contact with the player character,
+but it took longer than I thought it would. (Also, xm2, ym2)
+---------------------------------------------------------2001/04/05
+Finished work without incident this week as well.
+I'm not sure if it's because spring is starting or what, but the day passed by in a flash.
+There was this strong feeling of "I just finished work, but before I knew it I was in my room".
+Anyways, at this rate I'll be an old coot in no time.
+
+I'm trying to represent being underwater, but it just looks like drops of water placed around the player.
+Feels a bit like "marble" (indecipherable)...
+Dealing with translucency is heavy [on the processor?] and a pain, so not this time.
+Redid the musical notes module, and added tails. [TL note: The word for "tails" here could also mean sharp notes in music theory, but he couldn't have been adding something that basic to the music engine at this point, right?]
+It's 3 o'clock, but... that's it? Huh?
+---------------------------------------------------------2001/04/06
+Added a new map (Water: The Sequel) and arranged enemies in it.
+Unlike "Ikachan", the enemies are easy to defeat here, so it's bound to be a bit monotonous.
+Not that that's a bad thing. It's kind of like Metroid.
+---------------------------------------------------------2001/04/08
+Today I decided on a mail address,
+and spent my time updating my homepage.
+I thought, let's make at least some progress, and drew the underwater relay point I had conceived of earlier, but that's it.
+I'm not advancing at all, both in my day job and in gamedev.
+---------------------------------------------------------2001/04/09
+My upper-left wisdom tooth is starting to erupt.
+It's growing facing outward, which I got to know after getting an X-ray.
+I just hope it doesn't rip through my cheek...
+I put a save point and stuff in the "Relay Point" from yesterday.
+...It's normal.
+I'm trying to maintain the weapon/enemy balance I have right now.
+It's pretty hard, in some places it picks up and in other places it breaks down...
+I want to make a new weapon here.
+---------------------------------------------------------2001/04/10
+Added a new weapon. (Waver)
+There's a certain NPC that's very flat and thin.
+Basically, it's hard to land a hit on since your shots go horizontally.
+It feels almost like I added a whole new weapon just for this guy,
+but I think it'll prove more useful than Fireball.
+---------------------------------------------------------2001/04/11
+There was a lot on my mind yesterday and I had trouble falling asleep.
+Strangely, this excited state continued - it happens sometimes.
+Something or the other kept coming up after that that got me frustrated,
+but later, after responding to an email, my mood lifted a bit. 
+
+After work was done at the office today, I drew a picture. And put it in a map.
+Even I don't really get what it's supposed to represent. But that's fine.
+Later I did some balancing of the weapons, that was all.
+Progress is very unsatisfactory.
+The game's size is at present 270 / 980Kbyte, I wonder up till what size [TL note: I cannot make heads or tails of this 270/980 Kb expression]
+[players] will be willing to download it?
+---------------------------------------------------------2001/04/12
+Yesterday (Saturday), I asked someone to help me out,
+and they seemed to do it real quickly, but in truth it turned out that they had made a truly heinous map.
+When it comes to this, I guess working alone really won't do.
+Made event character (Su- no.5).
+I started working during the day, but gave up pretty quickly.
+It's already halfway through April...
+The scenario is about 1/3 done. I'm really worried.
+I just spent more time on the name entry in the game than on the rest of the game itself.
+It sure takes an odd person to do something like that... [TL note: No context given, is he talking about some game he was playing?]
+---------------------------------------------------------2001/04/15
+Added some conversation to the underwater stage. (Stainless [steel])
+It took pretty long, I spent an hour not being able to think up of lines.
+I noticed I'm not able to establish the character well.
+Honestly, the fact that a 24-something old man can only come up with the sort of lines you'd hear while playing house,
+it hurts. I'm so cringe.
+Next time I gotta get serious...
+...Hah. This ain't going anywhere, is it.
+---------------------------------------------------------2001/04/16
+Added a map (Relay Point).
+Put in the NPCs I had made earlier but hadn't used.
+It's a small map, so it was done with quickly.
+To be honest, I haven't decided where to go from here...
+In fact, I want to rethink the whole event message.
+---------------------------------------------------------2001/04/17
+I need to get to work at 8 tomorrow, so no gamedev today.
+---------------------------------------------------------2001/04/18
+I watched the newest "Addams Family" on video.
+They changed the whole cast, it felt like a shoddy remake.
+And on top of that, the Japanese dubbing wasn't great.
+After that, I finally finished "Twilight Syndrome (PS)".
+The story progression was rather modest.
+And, absolutely no progress on gamedev. And I'm feeling a bit out of it at my real job.
+I think I'm in good health.
+---------------------------------------------------------2001/04/19
+I went to renew my license today.
+The photo they took this time makes me look bald.
+I finally bought a mouse with a scroll wheel.
+I do have that at the office, but I got used to it so I wanted one for myself.
+I saw Toy Story 2. I've been renting a lot of videos lately,
+looks like that's just how major movies are. Or so I think.
+I haven't come across anything I'd call a lucky find, yet.
+
+Coming to gamedev, I added a boss. It was done around 2 o'clock.
+Seems like the weapons are too strong, I was able to beat it in a flash...
+That's not good.
+---------------------------------------------------------2001/04/22
+I got a raise. I'm grateful.
+The BBS fell to pieces, so I'll be making use of @nifty going forward.
+Well, the administrator went missing more than a year ago,
+so I was thinking this might happen sooner or later.
+
+Coming to gamedev, I'm not figuring out how to resolve this conversation,
+so for now, I'm going to go to the start and put the whole event in order.
+Or so I say, but there's sloppy lines of dialogue one after another...
+I'm thinking I should have more NPCs talk.
+It may seem signboard-ish, but it's probably better than having the player stumble forward without being told anything. [TL note: I think he means lore dump-y]
+So with that said, I added a Mimiga reading a book.
+---------------------------------------------------------2001/04/23
+The Fireball would sometimes sink into the ground, so I fixed that hackily.
+I do a lot of this sort of thing, because action games rely on adjusting parameters intuitively.
+I think it should be fine now...
+
+It was so cold today you could see your breath.
+On top of that it was raining.
+Lately, I've been feeling like I'm not getting enough sleep, so I went to bed.
+Sorry, and good night.
+---------------------------------------------------------2001/04/24
+I decided to remake the module for the NPC "Su-".
+The animations were each splitting the character up,
+so I thought I would consolidate it all to some extent. [TL note: Not sure what this means, probably a programming thing]
+I did a little pixel art today but stopped.
+
+I wanted to come up with a scenario that would suit the game,
+but I can't think of anything interesting at all.
+At this point I changed my way of thinking,
+and decided to add things to the [game] system for the sake of the scenario instead.
+Of course, it'll take time,
+but if that makes it more fun...
+---------------------------------------------------------2001/04/25
+I'll turn 24 on the 29th.
+I'm certainly turning into an old man, but it doesn't really feel like it.
+Though I can't seem to get rid of that nagging doubt that wonders if it's really okay to just be making games and stuff.
+
+Today, Birupaatsu (HN) visited, [TL note: HN is probably 'handle name', i.e. online username]
+and gave me "Castlevania Chronicles" (Konami: PS).
+Surprisingly, even he didn't know about this, despite owning the game,
+but the volume was unexpectedly high and gave me a bit of a shock.
+It's pretty different from the other games that I know of (not that I know many). [TL note: He uses a metaphor referring to a cat's forehead, a widely used simile for a small or narrow space.]
+2D ならここまでやれと言う事なのか―。[???]
+(But man, Silent Hill for the GBA was...)
+
+I'm redoing [an] event now.
+I'm thinking of adding functionality such that the character's face matches the conversation,
+so with this, you can have multiple (by which I really mean about 2) people talking at once.
+May has finally come storming in...
+I can't do this in 3 months!
+---------------------------------------------------------2001/04/30
+Drew 48x48 portraits for Soa Gravity, Su-, and Mimiga.
+"Soa Gravity" is long and hard to remember, so I'm renaming him to "Puu".
+---------------------------------------------------------2001/05/02
+◆Pix0210
+We're already in the latter half of Golden Week.
+Folks, have you been spending your time meaningfully?
+Even if I set myself a demanding schedule starting today,
+I don't have much hope of progressing with the game. 
+I'm going out drinking with Kakehi Kouji now.
+
+Until just now, I was working on the system where the character's face matches the conversation.
+I have it arranged so that, when the conversation starts, the portrait slides in to sit on the right of the text, which is on the left [of the message box].
+While the size is 48x48, I'm using a palette with sober browns.
+From here on out, of course, a lot of time will get carried away drawing portraits-
+Well, it's one of the things I wanted to do, so it's fine...
+To commemorate adding the portrait changing function, I'm upping the version number to Pix0210.
+---------------------------------------------------------2001/05/03
+After doing that yesterday, I slept without a care.
+I'm sorry for ignoring you all.
+I ended up sleeping until 3 o'clock today.
+How pathetic...
+
+Now that the portrait-changing system is done,
+I drew the portraits I need.
+Su- x2 / Chie / Mimiga / Mimiga with glasses / Puu x3
+I tried drawing them right away.
+Impressions... With the Mimiga, I basically used the same face for everyone, so it felt a bit out of place.
+I think this is just "one of those things" where you just kind of get used to it.
+So then, I published some more images.
+---------------------------------------------------------2001/05/05
+Yesterday Takenori came to hang out, so I wasn't that free.
+Today I took a break from work, and went to XAX. (It was really weird)  [TL note: Is this XAX Entertainment, http://www.xax.co.jp/? This is a CG studio, but it's a company, not a public attraction. Why would Pixel just be going there?]
+I'm in really high spirits, but my arm hurts.
+
+Today I drew the portrait for Monk,
+and added some save points and life points in various places.
+Halfway through I got bored of it and sorted out my mail and stuff.
+Please let me know if you have a cure for depression.
+---------------------------------------------------------2001/05/07
+Today - I borrowed some money from my manager. Complicated feelings...
+Put treasure chests in map. (Snake/Sand)
+Disabled taking damage during events. Added SFX for running out of ammo.
+What else... I made some adjustments to the map. It's easier now...
+Lowered the protagonist's dash parameter.
+Well, that sort of thing.
+In the end it got to 3 o'clock after all... Going to sleep.
+---------------------------------------------------------2001/05/08
+I thought I wouldn't do anything [today],
+but I tinkered with the Sand map (?) a little.
+Really, just a little bit...
+---------------------------------------------------------2001/05/09
+Received a drawing of Curly Brace from Naoku.
+It's awesome. They can really do anything, huh...
+And so, gamedev today was nothing  at  all.
+I've been starting to learn Perl lately. Only the introductory topics so far, though.
+I want to set up my own BBS someday.
+So, today is just updating the site.
+---------------------------------------------------------2001/05/10
+
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+
+https://web.archive.org/web/20010721155453fw_/http://hp.vector.co.jp/authors/VA022293/Making/Report2.html
+
+< Gamedev Monologuing - The Sequel >
+
+    "Gamedev Monologuing" was getting to be too long,
+  so I'm splitting it here. Also, I'm wondering if it was too much like a diary...
+
+(SorWing.png) [Missing image]
+
+↑A new character. Strong.
+Probably too much for the Doggy Gun.
+On top of that, they come in groups.
+That's because the weapon you just obtain is also strong-.
+
+
+◆ - Pix0210
+On the top I wrote about "reverse May blues"; [TL note: I think 'top' refers to the main website homepage. Also, 'May blues' is a phenomenon where college students and office workers feel down when school or work starts up.]
+What I meant, in short, was that there were things I hadn't started
+working on because they felt like too much of a bother,
+but these days, for some reason, I'm feeling more motivated, with a "let's do it!" feeling.
+My sense of time is paralysed, like it was payday before I knew it,
+so I finally caught up with putting together my schedule for the week
+sloppily, as though I was playing a simulation game.
+Felt like I was just assigning myself jobs (?) one after another in succession.
+Ahh, I want to draw stuff, I want to make a BBS!
+
+Today I made the Game Over.
+Gave some perfunctory thought to what effects to use when you die. Screen turns red...
+Then, just like in "Ikachan",
+I made a "Do you want to quit?" sort of event pop up.
+I also ended up attaching a BGM to that.
+Like "Finding an important item" or "Victory" BGM.
+In a word, a fanfare sort of thing; I ought to do those too from now on.
+After that I added the "Small key" event.
+---------------------------------------------------------2001/05/11
+I suddenly had a nosebleed.
+This happened at night after I'd returned from the office.
+I was just taking a breather, and picking my nose as usual, when it-
+...But anyways, it's been a long time since I saw this much blood with my own eyes... [TL note: He wrote 'earth' instead of 'blood', which I believe is a typo as they are homophonous.]
+The fact that nosebleeds don't hurt actually made it more eerie.
+
+The bleeding stopped, but when I got up next morning there were bloodstains all over and that was scary.
+Oh right. Speaking of blood, I have another story.
+Yesterday, I got bit by a mosquito for the first time this year.
+I was thinking "Ah! My knee itches!", when under the desk,
+I found a mosquito that had drank so much blood it couldn't fly much.
+I covered it in a tissue and squished it, but there was more blood than I thought.
+This time too, it was like, splattered.
+
+Speaking of splatters, I watched the Japanese horror film "Uzumaki".
+It was surreal, and the tempo was off.
+(The voice of the falling man was realistic, so that was good.)
+It's hard to say if it was scary. I wouldn't recommend it.
+But when I decided to watch it, whether to go to the cinema or whether to rent a video where you can rewind...
+There are a lot of parts like that [where you'd want to rewind] in tricky or hard-to-understand films.
+
+Coming to gamedev, I started adding a new system. (Sw) [What could this be?]
+This is something I'd been planning on right since the beginning, but - I'd been waiting on more details.
+Now, the player shouldn't get their hopes up.
+---------------------------------------------------------2001/05/14
+I live alone in my flat.
+At 3 a.m. today, there were noises from the next room, seems like some people were hanging out.
+In particular there was a deep, man's voice that grated against my ears.
+It was still noisy past 4 a.m.,
+so I went and put in a complaint. It finally got quiet, I'm glad.
+
+On the way home, I fell from my bike.
+I ended up falling on my senpai who was jogging beside me.
+My hand got cut just a bit.
+
+I haven't got enough sleep thanks to the incident early this morning.
+See, I usually sleep from 3 to 9 a.m.
+I went to bed today without doing anything [on the game].
+---------------------------------------------------------2001/05/15
+I went to bed early yesterday, so I got up at 6 in the morning.
+It was only 6 o'clock, but it was steaming hot.
+I opened a window, did the laundry, and put my futon away to air,
+and then worked on gamedev until I left the house after 9.
+I guess I could do things this way too.
+Although, the post-meal drowsiness was more than usual.
+To the point I really wanted to just fall over and pop off (14:00-15:00)
+
+The work in the morning was filling in for some things I had removed,
+and adding 3 event items and such. (SubBonbeTegami) [???, Spray can/gas canister, Letter]
+---------------------------------------------------------2001/05/16
+Hot weather's here, huh.
+Last year I relied on an air cooler,
+but this year I think I'll be eco-friendly and go for an electric fan.
+
+Coming to gamedev, I consolidated the cullet[s] into one spritesheet.
+Added the "Drowning" system.
+Changed the raison d'etre of the "cube" NPC. [TL note: "cube" was transliterated in katakana, but I see no precedent for such practice online. I'm wondering if this actually means something else, some sort of abbreviation used idiosyncratically for the occasion and lost to time.]
+Brought out its metallic texture with an animation.
+Something like a sparkle.
+I'm considering redoing Su-'s portrait. Since it's a bit hard to tell apart from Chie's.
+Just give Chie a simple "cute" style, and Su-... I wonder what to do with her-
+
+At this point, when I think about all the stuff I have in my head that I want to put in the game,
+it looks like it'll probably take another half year.
+Should I compromise somewhere (and call it prudence),
+or should I put my all (or half) on this game?
+
+Anyways, I've been putting events in based on a whim,
+so when I went back and looked them over from the beginning,
+I'm seeing a lot of inconcistencies, it's tedious, the expressions are repetitive...
+Being able to put together a scenario nice and succinctly is a skill I would love to have.
+---------------------------------------------------------2001/05/19
+I lost my wallet.
+I noticed when I was getting off the tram.
+Couldn't pay the fare, I explained the situation to a station employee and somehow made my way home.
+Rather than dropping it, I probably set it down somewhere and forgot.
+I have an idea of the location, too.
+I rushed back there, but it was too late...
+
+In the end, I found it was delivered to a neighbourhood police box. I'm so glad.
+My wallet had my everything in it.
+License, debit card, JCB as well... [TL note: JCB is a credit card company.]
+So, instead of going where I had planned to go,
+I got on a train and made my way to go pay the tram fare. I took a round-trip, so it cost 540 yen.
+Thought a one-way ticket is 180 yen.
+(Really, there are so many nice people in the world)
+Lost in thought and reflection, I walked home...
+
+Now, gamedev. I made the 3rd boss event.
+By which I mean I just wrote the pre-fight dialogue.
+As always, natural-sounding dialogue just doesn't come easily to me.
+Since this is one of the things I'm particular about, you see...
+---------------------------------------------------------2001/05/20
+ゲーム完成はまだ先として、モニタを頼むことにしました。[???]
+今日はモニタ用に致命的な問題点の解消とかいろいろ。
+カレットの画像を１枚にしたのもあったせいか、
+モニタバージョン、圧縮 295Kbyte 。コレはスバラシィ。
+「フロッピー配布としても、あと４倍はデータ作ってもＯＫよ」
+って事でしょうか、でもそれは勘弁してね。
+
+Anyways, it rained today.
+The weather's not good, and I'm also feeling kind of uneasy.
+Call it a premonition,
+but I hear the rainy season this year is really going to be rainy.
+Personally, it kind of just makes me want to disappear with an electric fan. [TL note: not too sure about this line]
+[By the way,] I finally bought a fan☆
+The cheapest one was about 3950 yen...
+The base is empty when you flip it over.
+The power cord comes out the top. (In other words there's no buttons on the base or anything like that)
+There are two combinations you can make with a rod to adjust the speed (which is a pain)
+...Somehow, it's a cute little thing.
+Now come, let us brave the rainy season together!!
+---------------------------------------------------------2001/05/22
+I got up earlier than usual this morning,
+so I decided to work on the game a bit.
+I started making the next map,
+but pretty much wasn't able to make satisfactory progress.
+There are days like this too.
+---------------------------------------------------------2001/05/23
+I touched up various miscellaneous things today.
+I've brought up these things before so I'll skip on writing out the details.
+Added a new weapon. It's a bit tricky, but it's good against groups of small fry. (B3)
+会社の仕事もそうなんだが、頑張ってるつもりで歩幅は狭い…。[???]
+
+For about a week now, I've been taking a free trial of the Nikkei Shimbun [newspaper].
+I tried giving it a read, but I'm busy at work and busy at home.
+After a week, there's a pile of newspapers lying here that I couldn't find the time to read.
+Guess I'll stop picking them up.
+---------------------------------------------------------2001/05/24
+These past 2 days, I've gotten a little away from gamedev,
+and have been making MIDIs and manga.
+In the first place, I would compose in MIDI (using Yamaha / XG only), 
+but because of working with Organya for so long, my way of using sounds has changed.
+After a long time, I'm thinking, "MIDI isn't so bad".
+There was a period when I wanted to be a game musician, y'know.
+
+With that said, today's development.
+Working on the next stage (Riv3).
+But I started drawing my second manga halfway through...
+The manga I'm drawing right now, it's only because I'm getting in the mood. Only because I just have the urge to draw right now...
+Ahh, but this isn't good for development.
+There are so many things I want to do, and it's all a matter of which one I'm in a condition to work on, see?
+---------------------------------------------------------2001/05/27
+Been wearing short sleeves and short pants lately. What am I, a kid?
+I don't dress like this when I go out into town. My legs are pretty hairy.
+いつでも「ストレートにならんかなァ」なんて悩んでいる。[???]
+ありえない。
+And then when it's cold on the way back home at night I regret it.
+
+I'm done with manga #3.
+Thanks to that, no progress on the game.
+一応、効果音作りをやったが、30分もかまってない. (Riv.wav) [???]
+Pretty serious problem for a development studio...
+It's 3 o'clock already. I'm going to bed.
+It's been a while since I found myself wishing I had another me. [TL note: not too sure about this line]
+---------------------------------------------------------2001/05/28
+4th manga. I'm cranking these out one per day. That's crazy.
+I find myself saying "I don't want to disturb this momentum".
+But even still, development is a little...
+
+Today I decided to remake the most recent maps.
+Reason being this "I'm walking through this map, and somehow there's nothing interesting about it..." feeling.
+There's a lot of tilesets,
+and the decision-making part of the code isn't so good, [TL note: given the mention of tilesets, is this 'decision-making code' referring to collision detection with like, slopes and stuff?]
+so I'm thinking of going ahead and redoing that as well.
+I haven't made a public release of this yet, but somehow,
+I'm not liking the enemy death animations, so...
+"I wanna redo that too..."
+Such dubious feelings I have.
+For the first time in a while, I'm getting that anxiety, like "When will this [game] be finished?..."
+---------------------------------------------------------2001/05/29
+I went to XAX by myself on my bike.
+Usually someone gives me a ride,
+so this time I was getting lost and it felt so, so far.
+On the way back, I bought shoes from a small shoe store that was starting to close down. (1900 yen)
+When I was getting a beef bowl at Matsuya, I saw a foreigner couple struggling [to communicate] with the guy at the counter. [TL note: Matsuya is a department store.]
+I felt like cutting in with "They're saying they just want a rice and salad".
+And "Two beers"... and such.
+
+I bought a CD-R drive. The cheapest one was 9800 yen. It was brand-new.
+Writing is 4-fold, reading is 8-fold. [TL note: this refers to the speed, given in multiples of 150 KB/s]
+I had wanted an 8-fold CD drive.
+Since 12-fold and beyond can get noisy...
+I haven't burned anything yet.
+No manga or gamedev today-
+---------------------------------------------------------2001/06/02
+Nope nope nope. This just won't do.
+It's the 3rd already and I haven't started work on gamedev in earnest.
+So with that said, I'm gonna force myself to work today.
+The map I just made. Is not fun at all.
+I almost completely rebuilt it, and added a new element to it, but somehow...
+
+I discovered a problem with one thing in the system design. To go into detail,
+when you pick up money, it runs an event,
+but it seems simultaneous events were not running;
+or if another event runs at the same time, you won't be able to pick up money...
+I moved money acquisition into its own module, so it's not an event anymore.
+
+It's not midnight yet, so let's keep going a bit longer...
+---------------------------------------------------------2001/06/03
+Continued gamedev.
+While adding decoration to the map without really knowing what I was doing,
+somehow, I was able to come to the decision of where to place the map itself.
+If I think about it, this is something I've been really into ever since making it, I guess. [???]
+Also, forcing myself to fix some bad bugs that had popped up...
+I think this is as far as my plans to clean up the code will go.
+
+Today, too, went by in the blink of an eye.
+I wanted to draw manga and I wanted to make CGI too.
+But it's almost 3 o'clock. I should prepare for tomorrow by going to sleep.
+---------------------------------------------------------2001/06/04
+Made an update after 3 days.
+
+Lately I've been playing "Tori Game", and listening to other people's MIDIs,
+and it's starting to make me notice the inadequacies of my own game.
+Besides making things, it's important to occasionally find some time to appreciate other people's things, isn't it.
+
+With that said, I worked on a bunch of random stuff today-
+Tweaked the sound effects a little, made the effects flashier,
+tried adding some weird items.
+
+It's because these are small details, that once you start fiddling with them, there's no end to it.
+Be it music or art, people who make things as a hobby will understand, I think.
+Without a hard release deadline either, or orders and directions to follow, it's just a matter of stamina, so to speak.
+Sooner or later, though, my head started hurting, and I didn't really know what I was doing anymore...
+Before I knew it, it was past 2 o'clock and I had not advanced the scenario one bit.
+Indeed, I shall tuck myself into bed.
+---------------------------------------------------------2001/06/07
+I've been getting questions like "Not finished yet?" these days.
+I have the motivation. Honest. In terms of gamedev progress, I'm right at the midpoint.
+I started development in August last year. If I keep going at this pace, will I be done in August next year?
+If I say things like that, it'll really get out of hand and take that long
+just because I went and made such a prediction. With that in mind, I'll do my best.
+My current goal shall be to debug in autumn, and release in winter.
+Thought I say that, the time will pass by in a flash, won't it...
+
+「マンガ」はゲーム完成までの
+ホームページ活性維持のために始めたに過ぎません。
+少しはまり気味ですが、今後も開発を中心にやることとします。[???]
+
+Today I finished the map from last time,
+did a bit of the next map's tileset,
+and drew a bit of the pixel art for a new character.
+
+After that I tested the CD-R's burning,
+watched a [rental] video, got some cheap groceries at the supermarket...
+On the weekends, I live a human-like lifestyle.
+On weekdays, both at home and at the office, I'm glued to the computer...
+Right now, it's 4:25 [a.m.] on the 10th... It's starting to get light outside, so I'm going to sleep.
+Good night.
+---------------------------------------------------------2001/06/09
+It is currently 4:12 [a.m.] on the 11th. If I don't get to bed soon it'll be bad.
+Today (i.e. the 10th) I added two new maps. Drew an NPC.
+I've named the maps "Flower Garden" and "Frog".
+"Flower Garden" is just what it sounds like,
+but "Frog" has frog faces (everywhere you look) drawn on the tileset,
+so it looks kinda sloppy and extreme...
+
+On weekends where I can't meet people much, I'm in low spirits.
+---------------------------------------------------------2001/06/10
+I tried drawing manga #9 today, but couldn't find a good ending so I gave it up.
+
+The tileset I thought was a failure last time, I redrew from scratch.
+I think it turned out well,
+but unlike the other tilesets, it doesn't have highlights, so I'm worrying it may look out of place.
+I okayed the last tileset, and decided to use a different approach for this one.
+
+At the office, the current project's deliverable was completed,
+and they were rushing to assign people for a different project.
+It got really busy this week...
+---------------------------------------------------------2001/06/12
+Put "Flower Garden" and "Frog" in the game.
+The NPCs aren't placed yet,
+but counterintuitively, the empty maps with nothing in them seem all the more evocative.
+I haven't decided on the particulars of what to put down...
+Same as always.
+---------------------------------------------------------2001/06/13
+Sure is the rainy season. It's raining right now.
+In Kyoto's rainy season, the rains are light, but they last long.
+
+Today, I modified one part of the enemy death cullet module.
+Added a new cullet (BL) and tested it.
+Also, while conversations have face portraits,
+I'm removing the portrayal for characters that aren't connected with the scenario.
+And so, while checking over that etc., it's past 2 o'clock.
+
+I have plans tomorrow to return home to my parents in Fukui for a while.
+It's Father's Day, and if I could drop by and have a chat...
+I'm a good son.
+---------------------------------------------------------2001/06/14
+I went back to my hometown for the weekend.
+I took my dumb ol' dog with me and went for a walk down some nostalgic alleys,
+but everything felt like it was in 2/3 scale. (Especially the neighbourhood around my elementary school)
+"If retrieval is difficult, shift your grip" is written.
+On buckets filled with clay... It's eerie. [TL note: that's what it says. no idea what this is about]
+
+Today is Monday. I went to bed yesterday around 10 o'clock, and woke up at 5 o'clock this morning.
+I wrote some mails, and it was 7, i.e. now.
+Coming to gamedev, my mind wandered thinking about where to go next with the game's progression, and I added one song (Flower Garden?).
+Also adjusted a map a bit. I still have some time before I need to report to work,
+so I'm thinkinng of starting on the next map...
+
+Around midnight, while on the phone with BA2, I drew a spritesheet for the game.
+I do anti-aliasing entirely by feel,
+so it seems appropriate to work on it while on a phone call.
+---------------------------------------------------------2001/06/18
+Come morning, the weather was clear, so I rode my bicycle to work.
+In the evening it started raining like crazy.
+I ended up going back [home] on foot.
+I've heard there's water scarcity conditions this year,
+so I should be grateful, but...
+Looks like I'll be catching the train to go to work tomorrow.
+
+Drew an enemy today.
+By now there are 3 characters[/enemies] that I just drew but they don't move. 
+Added a song. ...I actually made this one while at the office.
+I won't say it's complete yet, but it's kind of a gloomy song.
+---------------------------------------------------------2001/06/19
+For now, continnueed working on another map. (bush)
+It's finished to an extent, so I'm thinking about the enemy placement next.
+Maybe because it's not upbeat enough, but the BGM just isn't doing the trick.
+Planning to include one spritesheet in the scenario, originally, I wasn't planning on using one spritesheet.
+I wonder if this is alright... am I forcing it? Working alone, I can't help but worry about that...
+Ahh. Coming up with scenarios is not my cup of tea.
+---------------------------------------------------------2001/06/20
+Just linked the map I made.
+---------------------------------------------------------2001/06/22
+"Bagi" shock... [TL note: Possibly a reference to the film "Baghi: The Monster of Mighty Nature"?]
+---------------------------------------------------------2001/06/23
+Woke up in the afternoon.
+I was just thinking of going out for lunch when I noticed.
+My bike has a puncture...
+Cost 1260 yen to get it fixed.
+
+I went to buy [Adobe] Director today,
+but they only had Director Lite.
+The full version is 160,000 [yen],
+so it's a bit out of my budget,
+but the Lite version doesn't have Lingo Script included.
+I'm having second thoughts about buying... [TL note: It's not clear to me whether he bought it and has regrets, or reconsidered and didn't buy it.]
+
+Coming to gamedev, I made a new enemy and tried placing it.
+It's a tough enemy, but the Blade sure takes it out easily.
+---------------------------------------------------------2001/06/24
+I got home, had dinner, and it was 9 o'clock.
+I don't usually feel sleepy around that time, so I decided to go to bed. [TL note: Not sure what he's trying to say. Was he sleepy on that day, unlike usual? Was he trying to make a habit of sleeping earlier?]
+Even so, I ended up waking up 3 hours later, and got to work on the game.
+Come to think of it, I haven't touched it in two whole days.
+There was also the ShockWave port of "Ikachan",
+and correspondance for the source code availability request for "Azarashi".
+So, that's what I've been doing.
+I gave up on the ShockWave port of "Ikachan",
+but inspired by that, I'm considering getting into Java.
+
+Now then, speaking of game development...
+Bit by bit I'm deciding on where to place the map (Bush).
+I added an instakill move to the enemy character I made the other day, 
+and also added 2 characters that somewhat resemble it.
+I'm actually planning to further add one more character for the purposes of an event.
+At this rate of adding characters,
+I'll end up with a hundred by the time the game is done,
+but the player's only really going to take notice of half of them or less, right...
+---------------------------------------------------------2001/06/27
+Added an enemy character to the event I was talking about.
+It's not quite the level of a boss.
+It's a bit tough, but if you're prepared, you should manaage, if with some difficulty.
+On top of that, I'm planning to add a strong weapon,
+so now I'm wondering if it'll just be small fry in the end...
+---------------------------------------------------------2001/06/29
+I got up after 10, and since morning I've been diligently replying to mail.
+Before I knew it it was 1 o'clock, and I got on my bike to go to XAX, which took about an hour.
+I bought some shirts and pants and stuff at the department store.
+After that I got a call from Takenori, and we went out to drink.
+Although, I'm the kind of person for whom two cups of chuuhai is plenty, [TL note: Chuuhai is some kind of alcoholic drink.]
+so I should've asked to go out to eat instead...
+I didn't work on the game today (or on Sunday [tomorrow] either)...
+---------------------------------------------------------2001/06/30
+It is currently 3:15 [a.m.] on the 2nd.
+I ended up napping too long in the afternoon, so I thought, eh, whatever.
+The Director Lingo script reference book I'd ordered arrived today,
+whether or not I adopt it from here on out is something I'll need to think about.
+While I haven't decided for sure yet, there is demand for it,
+so I'm wondering if I should, in the end, switch my game's platform to it...
+There's a good chance of doing both, but I mean as the main thing-.
+Incidentally, I'm also considering Java.
+Ah, on the topic of programming, I put [learning] Perl on hold...
+So busy...
+---------------------------------------------------------2001/07/01
+After completeing Azarashi without incident (though there are parts I could really redo...)
+I resumed my main game development.
+But something's just...
+Until recently I was "a man for whom daytime drowsiness starts after 5 o' clock",
+but I've been feeling sleepy for a whole day now... Why?
+
+Made a new weapon, Cynical Blade (name subject to change).
+It's super strong. To make it more balanced, I've decreased the range.
+Against "Wing Soa", "Bat", "枯助". [???]
+But you know, a strong weapon is one of the joys of a good game.
+This is something I want to give importance to.
+---------------------------------------------------------2001/07/11
+Today I made 5 similar looking characters. (FL)
+The modules were 95% the same, so it was straightforward.
+Laid them out for inspection.
+Well, that's just how it is...
+---------------------------------------------------------2001/07/12
+It's already the second week of July.
+The plan initially was to have started debugging by now. As expected, it's not going how I'd like it to.
+It's still going to be a long way to go from here, so I'm kind of worried-
+But that's just normal at this point.
+Today, I placed the characters I made yesterday where I'd planned them to be.
+Assigned them their lines. Put in a weapon-explaining message.
+Well, that's just how it is...
+---------------------------------------------------------2001/07/13
+Aaaaahhh!!
+Saturday and Sunday, I didn't touch the game at all.
+Not going outside at all and having Monday arrive just like that is a scary thought.
+Wait, it's Monday today already.
+I just made a little bit of progress on an event. (Box Frog)
+I published two screenshots to make my presence felt.
+
+As for my day job, it's pretty relaxed at the moment,
+but apparently they'll be burying us in work soon, which is again scary.
+I finally started using Java. Or so I say, but all I did with it was display "Pixel-Online".
+Because of that - if possible, sometime this week, or rather by Thursday, I'd like to purchase FLASH.
+Once I buy it I think I'll keep using it all the time. It's a big purchase.
+---------------------------------------------------------2001/07/16
+
+
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+
+
+[URL MISSING. I remember grabbing this from the homepage but I can't seem to find it now]
+
+[Development Restart Announcement]
+
+**"I've made up my mind to restart. The reason for that"**
+
+(Restart.png) [Missing image]
+
+**"I've been taking solo gamedev too lightly."**
+
+La la laaa♪
+Something simple like a game, as long as you keep at it,
+sooner or later it'll be alll dooone!
+
+↑This was me a little while ago.
+
+
+There are people who make games as their job.
+They risk it all on the company's operations and make games.
+If a game like that fails, the development costs are down the drain.
+I can't imagine the kind of pressure that the company would be putting on you.
+
+I wanted to indulge in creating with a carefree heart right till the end,
+so I chose the path of developing a game on my own, but...
+**letting the quality drop for that reason** was a mistake, wasn't it.
+"But hey, y'know, it ain't like I'm a pro or something..." ←Me.
+
+Yes, considering this is a solo gamedev project with no investment,
+if you ask "Who's really at a loss here?" then you may get the feeling that "No one is",
+**but the truth is that the dev in question is super duper at a loss.**
+I wasn't even working under someone's orders. The result of all those years of labour,
+"Hah. I'm finally done..." won't cut it.
+"Yahhoooo!! Let's goooo!!"
+If it's not at least a festival-level uproarious celebration like that... it's a loss. 
+
+Me having second thoughts...
+
+After consulting with NAO,
+and being made to realise that it's just not fun,
+despite being anxious, I reconsidered the situation.
+
+Instead of forcibly trying to polish this game I made on autopilot,
+let me graciously cut out any unnecessary parts.
+It would be best to start over with this state of mind, I thought.
+
+**"If it gets finished, it will surely be a good game"**
+I said the same words a year ago, but now they mean something slightly different.
+I'll do my best, so for just a little longer, please stay tuned.
+
+
+(Line320.png) [Missing image] 
+2002/06/03
